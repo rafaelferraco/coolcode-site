@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cool Code</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #082439;
+      color: white;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .container {
+      padding: 40px;
+      max-width: 800px;
+    }
+
+    .logo {
+      max-width: 340px;
+      width: 100%;
+      margin-bottom: 30px;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      letter-spacing: 2px;
+      opacity: 0.9;
+      margin-bottom: 40px;
+    }
+
+    .contact {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+
+    .contact a {
+      color: white;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(255,255,255,0.4);
+      transition: all 0.3s ease;
+    }
+
+    .contact a:hover {
+      opacity: 0.8;
+      border-bottom-color: white;
+    }
+
+    .footer {
+      margin-top: 50px;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 24px;
+      }
+
+      .subtitle {
+        font-size: 1rem;
+      }
+
+      .contact {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    
+    <!-- Substitua logo.png pela sua logo atual -->
+    <img src="logo.png" alt="Cool Code" class="logo" />
+
+    <div class="subtitle">
+      Tecnologia • Inovação • IA
+    </div>
+
+    <div class="contact">
+      <a href="mailto:contato@coolcode.com.br">
+        contato@coolcode.com.br
+      </a>
+    </div>
+
+    <div class="footer">
+      © Cool Code
+    </div>
+  </div>
+</body>
+</html>
